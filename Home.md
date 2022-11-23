@@ -33,4 +33,13 @@ _Hieronder een foto van de ideeën:_
 ![idee2](https://user-images.githubusercontent.com/112855878/203582974-c39c9a38-5d96-4c48-a444-9fc1870b6aa7.jpg)
 
 ## 4. Een idee uitwerken (convergeren)
+Uiteindelijk heb ik gekozen voor het idee hordelopen, ik vind mijzelf sportief en spring zo over mijn obstakels. Ik heb delen van mijn doelen toegevoegd in mijn praatplaat, verder kan je zien dat de 2 horden te maken hebben met mijn huidige en komende leerjaar.
 
+Tot slot heb ik in mijn tekening dingen toegepast zoals:
+
+- Een titel
+- Kleuren. Rood voor de horde en grijs voor schaduw
+- Klein beetje hiërarchie in typografie
+
+_Hieronder een foto van de praatplaat:_
+![praatplaat](https://user-images.githubusercontent.com/112855878/203584304-0add17b7-420f-4336-9d97-431e2eed119d.jpg)
