@@ -45,4 +45,5 @@ Tot slot heb ik in mijn tekening dingen toegepast zoals:
 - Klein beetje hiërarchie in typografie
 
 _Hieronder een foto van de praatplaat:_
+
 <img src="https://user-images.githubusercontent.com/112855878/203584304-0add17b7-420f-4336-9d97-431e2eed119d.jpg" width="50%">
