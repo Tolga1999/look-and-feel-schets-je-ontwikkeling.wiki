@@ -21,7 +21,7 @@ _Hieronder een foto van de tijdlijn_:
 <img src="https://user-images.githubusercontent.com/112855878/203581293-25cea2c6-ace2-401b-9619-17a0e14ec704.jpg" width="50%">
 
 ## 3. Meerdere ideeën schetsen (divergeren)
-Ik wist in het begin niet wat ik als tekening wilde voor mijn praatplaat, hiervoor heb ik zitten brainstormen. Ik heb 4 verschillende ideeën bedacht en er eent gekozen. 
+Ik wist in het begin niet wat ik als tekening wilde voor mijn praatplaat, hiervoor heb ik zitten brainstormen. Ik heb 5 verschillende ideeën bedacht en er een gekozen. 
 
 Dit waren de verschillende ideeën:
 
@@ -29,6 +29,7 @@ Dit waren de verschillende ideeën:
 - Hordelopen over obstakels (lekker sportief)
 - Een economische grafiek met supports (combinatie van hobbies en naar boven => positief. Supports zijn plekken waar je een stap terug neemt en verder kan groeien).
 - Een plantje dat groeit tot een boom (je begint klein, wordt groot. Letterlijk groeien als persoon => positief)
+- Varen in een boot
 
 _Hieronder een foto van de ideeën:_
 
